@@ -922,7 +922,56 @@
 							"@language": "de",
 							"@value": "Bei einem Erstkontakt, empfängt die Besatzung von DS9 die Wadi, ein Volk aus dem Gamma-Quadrant, das Spiele über alles liebt. Als Quark versucht sie zu betrügen fordern die Wadi ihn zu einem ihrer Spiel heraus. Sisko, Kira, Dax und Bashir sind daraufhin verschwunden und finden sich in einer surrealen Umgebung wieder wo man sie auffordert zum Ziel zu gehen."
 						}
-					]
+					],
+					"review": {
+						"@type": "Review",
+						"inLanguage": "en",
+						"creator": {
+							"@type": "Organization",
+							"@id": "https://bittersmann.de/startrek/organizations#StarterTrek",
+							"name": "Starter Trek"
+						},
+						"datePublished": "2026-11-23",
+						"video": {
+							"@type": "VideoObject",
+							"embedUrl": "https://www.youtube-nocookie.com/embed/R4bEIVuxcWc"
+						},
+						"reviewRating": [
+							{
+								"@type": "Rating",
+								"author": {
+									"@type": "Person",
+									"@id": "https://bittersmann.de/startrek/people#TawnyNewsome",
+									"name": "Tawny Newsome"
+								},
+								"ratingValue": 2.5,
+								"worstRating": 0,
+								"bestRating": 5
+							},
+							{
+								"@type": "Rating",
+								"author": {
+									"@type": "Person",
+									"@id": "https://bittersmann.de/startrek/people#AndrewTi",
+									"name": "Andrew Ti"
+								},
+								"ratingValue": 4,
+								"worstRating": 0,
+								"bestRating": 5
+							},
+							{
+								"@type": "Rating",
+								"author": {
+									"@type": "Person",
+									"@id": "https://bittersmann.de/startrek/people#JessieGender",
+									"name": "Jessie Gender"
+								},
+								"ratingValue": 2.5,
+								"worstRating": 0,
+								"bestRating": 5
+							}
+						]
+					}
 				},
 				{
 					"@type": "TVEpisode",
