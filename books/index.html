@@ -106,7 +106,7 @@ function renderReviews(book) {
 function renderReviewDetails(book, review) {
 	return `
 		<details name="review-${book.isbn}" lang="en" property="video" typeof="VideoObject">
-			<summary title="${review.datePublished ?? ''}">${review.creator?.name.substring(0, 1)}</summary>
+			<summary title="${review.datePublished ?? ''}">${initial(review.creator?.name)}</summary>
 			<div>
 				<div property="video" typeof="VideoObject" hidden="">
 					<meta
@@ -122,6 +122,55 @@ function renderReviewDetails(book, review) {
 			</div>
 		</details>
 	`;
+}
+
+function initial(name) {
+	if (name == 'The Art of Storytelling') {
+		return 'AS';
+	}
+	if (name == 'Jessie Gender') {
+		return 'JG';
+	}
+	if (name == 'Larry Nemecek') {
+		return 'LN';
+	}
+	if (name == 'Mr. Know-It-All') {
+		return 'KA';
+	}
+	if (name == 'Nerdzika') {
+		return 'NG';
+	}
+	if (name == 'OrangeRiver') {
+		return 'OR';
+	}
+	if (name == 'Outside Views Books') {
+		return 'OV';
+	}
+	if (name == 'Starter Trek') {
+		return 'ST';
+	}
+	if (name == 'Steve Shives') {
+		return 'SV';
+	}
+	if (name == 'TrekCulture') {
+		return 'TC';
+	}
+	if (name == 'Trek Welten') {
+		return 'TW';
+	}
+	if (name.startsWith('Mr. ')) {
+		return name[4];
+	}
+	if (name.startsWith('The ')) {
+		return name[4];
+	}
+	if (name.startsWith('An ')) {
+		return name[3];
+	}
+	if (name.startsWith('A ')) {
+		return name[2];
+	}
+	return name[0];
 }
 			</script>
 	</body>
