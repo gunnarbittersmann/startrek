@@ -18,6 +18,12 @@
 		if ($name == 'The Art of Storytelling') {
 			return 'AS';
 		}
+		if ($name == 'Andrew Ti') {
+			return 'AT';
+		}
+		if ($name == 'Ellie Littlechild') {
+			return 'EL';
+		}
 		if ($name == 'Jessie Gender') {
 			return 'JG';
 		}
@@ -36,6 +42,9 @@
 		if ($name == 'Outside Views Books') {
 			return 'OV';
 		}
+		if ($name == 'Seán Ferrick') {
+			return 'SF';
+		}
 		if ($name == 'Starter Trek') {
 			return 'ST';
 		}
@@ -44,6 +53,12 @@
 		}
 		if ($name == 'TrekCulture') {
 			return 'TC';
+		}
+		if ($name == 'Tawny Newsome') {
+			return 'TN';
+		}
+		if ($name == 'Tom Roberts-Finn') {
+			return 'TR';
 		}
 		if ($name == 'Trek Welten') {
 			return 'TW';
