@@ -15,11 +15,38 @@
 	$data = json_decode($json, TRUE);
 
 	function initial($name) {
+		if ($name == 'The Art of Storytelling') {
+			return 'AS';
+		}
+		if ($name == 'Jessie Gender') {
+			return 'JG';
+		}
+		if ($name == 'Larry Nemecek') {
+			return 'LN';
+		}
+		if ($name == 'Mr. Know-It-All') {
+			return 'KA';
+		}
+		if ($name == 'Nerdzika') {
+			return 'NG';
+		}
+		if ($name == 'OrangeRiver') {
+			return 'OR';
+		}
+		if ($name == 'Outside Views Books') {
+			return 'OV';
+		}
 		if ($name == 'Starter Trek') {
-			return 'Y';
+			return 'ST';
+		}
+		if ($name == 'Steve Shives') {
+			return 'SV';
+		}
+		if ($name == 'TrekCulture') {
+			return 'TC';
 		}
 		if ($name == 'Trek Welten') {
-			return 'W';
+			return 'TW';
 		}
 		if (str_starts_with($name, 'Mr. ')) {
 			return $name[4];
