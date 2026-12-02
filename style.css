@@ -409,17 +409,16 @@ img {
 summary {
 	width: fit-content;
 	white-space: nowrap;
+  
+  [property="review"] & {
+    font-size: 0.8em;
+  }
 }
 
 details:has(.new) summary {
 	color: var(--new-marker-text-color);
 	background: var(--new-marker-background-color);
 	outline: 0.4em solid var(--new-marker-background-color);
-}
-
-.review-range,
-.review-lang {
-	font-size: 0.8em;
 }
 
 iframe {
