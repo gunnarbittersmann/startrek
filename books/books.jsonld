@@ -230,6 +230,48 @@
 							"embedUrl": "https://www.youtube-nocookie.com/embed/qhbiXR-oySY"
 						}
 					}
+				},
+				{
+					"@type": "Book",
+					"name": "Echoes in Iternity",
+					"author": {
+						"@type": "Person",
+						"@id": "https://bittersmann.de/startrek/people#DavidMack",
+						"name": "David Mack",
+						"givenName": "David",
+						"familyName": "Mack"
+					},
+					"isBasedOn": {
+						"@type": "TVSeries",
+						"@id": "https://bittersmann.de/startrek/series/tos"
+					},
+					"datePublished": "2026-10-27",
+					"description": {
+						"en": "THREE LIVES: A child mourns the mother she’ll never know; a scion of privilege falls into disgrace and yearns to redeem his sullied name; and a young Starfleet officer who dreams of a life lived amidst the stars receives his first starship command...each of them unaware that the threads of their lives are fated to be eternally intertwined. THREE DECADES: On the surface of barren world KX-1 lies a secret fallen from the stars. But this desolate planet is accessible only during brief intervals, many years apart, thanks to its complex orbit between two black holes, whose fearsome gravities bend space and time. To unravel its cosmic mysteries will be the work of not one mission but three, carried out over the course of twenty-seven years. ONE DESTINY: As flaring tensions place innocent lives in peril, three souls who have no reason to trust one another must put aside their fears and suspicions to embrace the possibility of a grander cosmos than they’ve ever dared to imagine, one in which all that we do in life echoes in eternity…"
+					},
+					"url": "https://www.simonandschuster.com/books/Echoes-in-Eternity/David-Mack/Star-Trek-The-Original-Series/9781668233672",
+					"image": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668233672/echoes-in-eternity-9781668233672_lg.jpg",
+					"isbn": "9781668233672",
+					"numberOfPages": 368,
+					"publisher": {
+						"@type": "Organization",
+						"@id": "https://bittersmann.de/startrek/organizations#PocketBooks",
+						"name": "Pocket Books"
+					},
+					"review": {
+						"@type": "Review",
+						"inLanguage": "en",
+						"creator": {
+							"@type": "Person",
+							"@id": "https://bittersmann.de/startrek/people#JessieGender",
+							"name": "Jessie Gender"
+						},
+						"datePublished": "2026-11-17",
+						"video": {
+							"@type": "VideoObject",
+							"embedUrl": "https://www.youtube-nocookie.com/embed/5Rkah4yZwt0"
+						}
+					}
 				}
 			]
 		},
