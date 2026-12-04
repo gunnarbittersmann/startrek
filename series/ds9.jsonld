@@ -6439,7 +6439,22 @@
 							"@language": "de",
 							"@value": "Auf einem Planeten im Gamma-Quadranten hilft Bashir den Bewohnern dabei, sie von ihrer bislang tödlich verlaufenden Krankheit zu heilen, mit der sie einst durch das Dominion infiziert wurden."
 						}
-					]
+					],
+					"review": {
+						"@type": "Review",
+						"inLanguage": "en",
+						"name": "Retro Review | The Six Doctors",
+						"creator": {
+							"@type": "Person",
+							"@id": "https://bittersmann.de/startrek/people#SteveShives",
+							"name": "Steve Shives"
+						},
+						"datePublished": "2026-12-03",
+						"video": {
+							"@type": "VideoObject",
+							"embedUrl": "https://www.youtube-nocookie.com/embed/YEFhA66Snxs"
+						}
+					}
 				},
 				{
 					"@type": "TVEpisode",
