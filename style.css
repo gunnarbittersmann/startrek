@@ -287,7 +287,7 @@ dt, dd, dd ul {
 ul:has(details) {
 	display: flex;
 	flex-wrap: wrap;
-  column-gap: 0.5em;
+	column-gap: 0.5em;
 	
 	li, details {
 		display: contents;
